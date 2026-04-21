@@ -25,5 +25,4 @@ WHERE status = 'AVAILABLE'
 AND trust_score >= 80
 ORDER BY distance_km ASC , trust_score DESC;
 
--- Đầu vào : trust_score và distance_km 
 -- Luồng logic : kiểm tra điểm tín nhiệm phải lớn hơn 80 và status là available , sắp xếp các tài xế có khoảng cách tới quán là gần nhất và ưu tiên người có điêm tín nhiệm cao hơn 
